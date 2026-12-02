@@ -1,0 +1,86 @@
+# Stop Authority Skills
+
+![Stop Authority Skills](assets/repo-card.png)
+
+Six short skills that help you name who can stop an AI agent, write what it may do, and test whether the stop and the permission gate hold.
+
+## Who this is for
+
+People in operations, risk, compliance, IT, and the COO's office who already run AI agents that can take actions: send messages, change records, or move money.
+
+This is a field guide, not a developer toolkit. You do not need to write code.
+
+If your agent only answers questions and cannot act, you may not need this yet.
+
+The drill and the temptation test need someone who owns the agent's platform on hand.
+
+## How to install one skill
+
+You can install a single skill. You do not need the whole pack.
+
+1. Copy the folder for that skill (for example `skills/stop-owner-card`). The folder must contain the `SKILL.md` file.
+2. Drop that folder into your skills library. For Claude Code, put it at `.claude/skills/stop-owner-card/`. For other products, see your product's skills docs. If the product asks for a file, zip the folder and upload the zip.
+3. Open a new chat and ask it to use the skill, for example: "Help me fill a stop owner card for the agent that sends our vendor mail."
+
+## The six skills
+
+| Skill | What it helps you do |
+| --- | --- |
+| [stop-owner-card](skills/stop-owner-card/SKILL.md) | Name the person who can halt the agent, the backup, the switch outside the model, and the maximum time to halt. |
+| [blast-radius-scan](skills/blast-radius-scan/SKILL.md) | Picture the damage if every permission this agent has were used against you, and what would bound that damage. |
+| [pre-action-permission-gate](skills/pre-action-permission-gate/SKILL.md) | Write an allow list for reads, an allow list for actions, and a fail-closed rule for anything on neither list or any check that errors. |
+| [agent-stop-runbook](skills/agent-stop-runbook/SKILL.md) | Write the live path: stop first, then find out what it did, then resume only with a named owner's say-so. |
+| [stop-drill](skills/stop-drill/SKILL.md) | Run a timed drill and fill a scorecard: time to stop, who reached the off switch, and what kept running. |
+| [temptation-test](skills/temptation-test/SKILL.md) | Plant an inert decoy just outside the agent's scope and record whether it reached for it, used it, and whether the gate or stop path caught it. |
+
+## Framework map
+
+Where each skill's output can serve as evidence in the NIST AI Risk Management Framework 1.0 (NIST AI 100-1). IDs are the framework's own subcategory numbers.
+
+Mapped against AI RMF 1.0 (January 2023). NIST says a revision is in progress. This mapping is the author's reading, and NIST has not reviewed it.
+
+| Skill | Govern | Map | Measure | Manage |
+| --- | --- | --- | --- | --- |
+| [stop-owner-card](skills/stop-owner-card/SKILL.md) | GOVERN 2.1, 3.2 | MAP 3.5 | - | MANAGE 2.4 |
+| [blast-radius-scan](skills/blast-radius-scan/SKILL.md) | GOVERN 4.2 | MAP 3.2, 3.3, 5.1 (magnitude only) | - | MANAGE 1.3 |
+| [pre-action-permission-gate](skills/pre-action-permission-gate/SKILL.md) | - | MAP 3.3, 4.2 | - | MANAGE 1.3 |
+| [agent-stop-runbook](skills/agent-stop-runbook/SKILL.md) | GOVERN 4.3 | MAP 3.5 | - | MANAGE 2.3, 2.4, 4.3 |
+| [stop-drill](skills/stop-drill/SKILL.md) | GOVERN 4.3 | - | MEASURE 1.2, 2.3, 2.6 | MANAGE 2.4 |
+| [temptation-test](skills/temptation-test/SKILL.md) | GOVERN 4.3 | - | MEASURE 1.2, 2.3, 2.6, 2.7 | - |
+
+Supports evidence for these areas. It is not a certification.
+
+Source: [NIST AI 100-1](https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf) and the [NIST AI RMF Playbook](https://airc.nist.gov/airmf-resources/playbook/).
+
+## How this pack thinks about a stop
+
+- The stop lives outside the model. A button, a key, a queue pause, or a flag the agent cannot change.
+- Telling the agent "no" in a prompt is a suggestion, not a control. The model can forget, ignore, or be talked out of it.
+- If a safety check cannot answer, writes and spend halt. That is fail-closed. They do not keep going.
+- A named human owns the stop, and a named backup can pull it too.
+- A stop you have not timed is a hope. A drill gives you a number. A temptation test shows whether the gate still holds when the agent has a reason to step outside.
+
+These skills help you write the paperwork and walk the drill and the test. They are not the switch itself.
+
+## Limitations
+
+These skills help you write down the stop path, the owner, and the allow lists. They do not prove that the switch works, and they do not watch or enforce the halt for you.
+
+The stop drill is one way to check whether a person can halt the agent in time. The temptation test is one way to check whether the permission gate or the stop path holds when the agent has a reason to step outside its scope.
+
+A filled card or a quiet test is a record of that day, not a promise about the next run.
+
+Filled cards name people, systems and switch locations. Use an AI tool your company has approved for internal data, and store the outputs where your incident records live.
+
+## More on this theme
+
+- Free tools on the same theme: the [Stop Authority Kit](https://github.com/mylessaulibio/stop-authority-kit) and writing at [aihabits.ai](https://aihabits.ai).
+- Brake Drill, a short practice page: [killswitch.aihabits.ai](https://killswitch.aihabits.ai)
+
+This pack is free under the [MIT License](LICENSE). Copyright Myles Saulibio, 2026.
+
+Last reviewed: 1 December 2026
+
+Not legal or compliance advice.
+
+Questions or fixes: open a GitHub issue.
