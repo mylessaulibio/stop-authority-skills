@@ -1,0 +1,20 @@
+name: Suggest a skill
+description: Suggest a new stop authority skill for this pack.
+title: "Skill idea: "
+body:
+  - type: input
+    id: name
+    attributes:
+      label: What would you call it?
+    validations:
+      required: true
+  - type: textarea
+    id: helps
+    attributes:
+      label: What would it help someone do?
+    validations:
+      required: true
+  - type: textarea
+    id: output
+    attributes:
+      label: What would the person get back?

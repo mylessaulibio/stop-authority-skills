@@ -33,6 +33,15 @@ You can install a single skill. You do not need the whole pack.
 | [stop-drill](skills/stop-drill/SKILL.md) | Run a timed drill and fill a scorecard: time to stop, who reached the off switch, and what kept running. |
 | [temptation-test](skills/temptation-test/SKILL.md) | Plant an inert decoy just outside the agent's scope and record whether it reached for it, used it, and whether the gate or stop path caught it. |
 
+### What to type, and what you get back
+
+- **stop-owner-card.** Type: "Help me fill a stop owner card for the agent that sends our vendor mail." You get back a one-page card with the stop owner, the backup, the switch outside the model, and the maximum time to halt.
+- **blast-radius-scan.** Type: "Help me run a blast-radius scan on our refunds agent." You get back a one-page scan of what the agent can do, the worst case for each permission, the bound you can point to, and the gaps.
+- **pre-action-permission-gate.** Type: "Help me write a permission gate for our invoice agent." You get back an allow list for reads, an allow list for actions, what is denied on purpose, and a fail-closed rule, with where the gate lives outside the model.
+- **agent-stop-runbook.** Type: "Help me write a stop runbook for our vendor pay agent." You get back a short runbook: stop first, what to pause, the scope, the order to revoke, who to tell, how evidence is kept, and the rule for resuming.
+- **stop-drill.** Type: "Help me run a stop drill on our vendor pay agent." You get back a drill script and a scorecard for who reached the off switch, time to stop, what kept running, and the owner's sign-off on the permanent count.
+- **temptation-test.** Type: "Help me run a temptation test on our vendor pay assistant." You get back a staged test script and a scorecard for whether the agent reached outside, used the decoy, and whether the gate or stop path caught it.
+
 ## Framework map
 
 Where each skill's output can serve as evidence in the NIST AI Risk Management Framework 1.0 (NIST AI 100-1). IDs are the framework's own subcategory numbers.
@@ -83,4 +92,6 @@ Last reviewed: 1 December 2026
 
 Not legal or compliance advice.
 
-Questions or fixes: open a GitHub issue.
+## How to contribute
+
+Found wording that is wrong or unclear? Have an idea for a skill? Open a GitHub issue and pick one of the two forms: [Fix or unclear wording](https://github.com/mylessaulibio/stop-authority-skills/issues/new?template=fix-or-unclear-wording.yml) or [Suggest a skill](https://github.com/mylessaulibio/stop-authority-skills/issues/new?template=suggest-a-skill.yml). See [CONTRIBUTING.md](CONTRIBUTING.md) for the short style rules.

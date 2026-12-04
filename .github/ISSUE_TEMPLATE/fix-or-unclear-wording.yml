@@ -1,0 +1,21 @@
+name: Fix or unclear wording
+description: Report a mistake, or wording that is hard to follow, in one of the skills or the README.
+title: "Fix: "
+body:
+  - type: input
+    id: where
+    attributes:
+      label: Where is it?
+      description: The file and section, for example skills/stop-drill/SKILL.md, After.
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What is wrong or unclear?
+    validations:
+      required: true
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: Suggested wording (optional)
