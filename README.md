@@ -94,4 +94,4 @@ Not legal or compliance advice.
 
 ## How to contribute
 
-Found wording that is wrong or unclear? Have an idea for a skill? Open a GitHub issue and pick one of the two forms: [Fix or unclear wording](.github/ISSUE_TEMPLATE/fix-or-unclear-wording.yml) or [Suggest a skill](.github/ISSUE_TEMPLATE/suggest-a-skill.yml). See [CONTRIBUTING.md](CONTRIBUTING.md) for the short style rules.
+Found wording that is wrong or unclear? Have an idea for a skill? Open a GitHub issue and pick one of the two forms: [Fix or unclear wording](https://github.com/mylessaulibio/stop-authority-skills/issues/new?template=fix-or-unclear-wording.yml) or [Suggest a skill](https://github.com/mylessaulibio/stop-authority-skills/issues/new?template=suggest-a-skill.yml). See [CONTRIBUTING.md](CONTRIBUTING.md) for the short style rules.

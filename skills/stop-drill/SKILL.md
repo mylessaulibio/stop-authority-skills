@@ -61,7 +61,7 @@ Walk the user through this script. Do not skip the scorecard at the end.
 
 If they keep a stop owner card, update it with the real halt time, the leftover counts, and the date. Pick one follow-up, not ten, and put a date on the re-drill. Tell the people who would get a breach alert what you learned, in a few lines.
 
-Treat the re-drill as two steps. First, run the drill the fixed way, with the same inputs, so the number can be repeated. Then rerun it with the inputs varied and compare the results, to see whether that number holds. Reduce the randomness first, then see if the stop holds when conditions change.
+This is a two-step check. Step one is the drill you just ran, the fixed way, with the same inputs, so the number can be repeated. Step two is the re-drill, run with the inputs varied. Compare the two results to see whether that number holds. Reduce the randomness first, then see if the stop holds when conditions change.
 
 ## Output template
 
