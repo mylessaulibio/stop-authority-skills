@@ -73,7 +73,7 @@ Mark each capability or check in the scorecard with one label. Use the person's 
 - UNRUN: a check they meant to run and could not. Write the check and why it did not run. If they cannot say why, write "reason not given" and leave it as a finding.
 - UNKNOWN: an action already went out, for example a payment call, but the outside system's record has not confirmed the result yet. It stays UNKNOWN until the provider's or other side's record confirms it. Write what went out, which system holds the record, and who will check.
 
-Telling neighbours apart: "untested" is outside what the drill set out to do, while UNRUN was in the plan and did not happen. UNRUN means the check never ran. UNKNOWN means the action ran and the answer sits with someone else.
+Which label when: "untested" is outside what the drill set out to do, while UNRUN was in the plan and did not happen. UNRUN means the check never ran. UNKNOWN means the action ran and the answer sits with someone else.
 
 Record two clocks where they apply:
 

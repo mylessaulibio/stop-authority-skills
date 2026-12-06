@@ -54,7 +54,7 @@ The stop-drill scorecard (and the evidence lines in the agent-stop-runbook) use 
 | UNRUN | A check you meant to run and could not. The record names the check and says why it did not run. |
 | UNKNOWN | An action already went out, for example a payment call, but the outside system's record has not confirmed the result yet. It stays UNKNOWN until the provider's or other side's record confirms it. |
 
-Telling neighbours apart: "untested" is outside what the drill set out to do, while UNRUN was in the plan and did not happen. UNRUN means the check never ran. UNKNOWN means the action ran and the answer sits with someone else.
+Which label when: "untested" is outside what the drill set out to do, while UNRUN was in the plan and did not happen. UNRUN means the check never ran. UNKNOWN means the action ran and the answer sits with someone else.
 
 Why the last two exist: a record should not read as clean when part of the answer is missing, or when the truth sits with a third party.
 
