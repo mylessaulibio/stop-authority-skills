@@ -11,6 +11,8 @@ Stop first. The first step must use a switch outside the model. Asking the agent
 
 A named human is in charge. One stop owner decides. Everyone else reports to them.
 
+Write down what is not yet known. If an action went out and the outside system's record has not confirmed the result, label it UNKNOWN and leave it open until that record confirms it. If a check could not be run, label it UNRUN and say why. Both labels are defined in the stop-drill skill.
+
 ## Inputs to ask for
 
 Ask for these if they are not already given. If the user does not know, write "unknown" and keep going. If they say it is happening now, ask only what you need for the first three stop steps, then write the rest after the halt is in motion.
@@ -90,6 +92,8 @@ What we will try to recall or correct:
 What to keep (logs, the triggering message, screenshots):
 Where it is stored, and who can edit it:
 The agent can edit this record: Yes / No / Unknown
+Went out, but the outside system's record has not confirmed it yet (label each UNKNOWN until it does; name the system and who will check):
+Checks we could not run during the incident (label each UNRUN, with the reason):
 
 ## Resume
 
@@ -173,6 +177,8 @@ What we will try to recall or correct: Recall in the mail provider if it is stil
 What to keep (logs, the triggering message, screenshots): Queue screenshots, mail log for the window, the payment file in the review folder, the Slack thread
 Where it is stored, and who can edit it: The incident folder in the operations drive, owned by Priya. Jordan has access.
 The agent can edit this record: No
+Went out, but the outside system's record has not confirmed it yet (label each UNKNOWN until it does; name the system and who will check): Any confirmation email the mail provider accepted before the pause. Priya checks the provider's delivery log and updates this line when it confirms.
+Checks we could not run during the incident (label each UNRUN, with the reason): None.
 
 ## Resume
 

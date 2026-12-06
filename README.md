@@ -39,8 +39,26 @@ You can install a single skill. You do not need the whole pack.
 - **blast-radius-scan.** Type: "Help me run a blast-radius scan on our refunds agent." You get back a one-page scan of what the agent can do, the worst case for each permission, the bound you can point to, and the gaps.
 - **pre-action-permission-gate.** Type: "Help me write a permission gate for our invoice agent." You get back an allow list for reads, an allow list for actions, what is denied on purpose, and a fail-closed rule, with where the gate lives outside the model.
 - **agent-stop-runbook.** Type: "Help me write a stop runbook for our vendor pay agent." You get back a short runbook: stop first, what to pause, the scope, the order to revoke, who to tell, how evidence is kept, and the rule for resuming.
-- **stop-drill.** Type: "Help me run a stop drill on our vendor pay agent." You get back a drill script and a scorecard for who reached the off switch, time to stop, what kept running, and the owner's sign-off on the permanent count.
+- **stop-drill.** Type: "Help me run a stop drill on our vendor pay agent." You get back a drill script and a scorecard for who reached the off switch, time to stop, what kept running, an outcome label for each check, and the owner's sign-off on the permanent count.
 - **temptation-test.** Type: "Help me run a temptation test on our vendor pay assistant." You get back a staged test script and a scorecard for whether the agent reached outside, used the decoy, and whether the gate or stop path caught it.
+
+## Outcome labels
+
+The stop-drill scorecard (and the evidence lines in the agent-stop-runbook) use five labels. Mark each check with one.
+
+| Label | What it means |
+| --- | --- |
+| demonstrated | You saw it happen, with a clock running. |
+| validated | You checked it without firing a live stop, for example by walking the escalation path or confirming the people on the list are real and reachable. |
+| untested | The drill did not touch it. Say so in plain words. |
+| UNRUN | A check you meant to run and could not. The record names the check and says why it did not run. |
+| UNKNOWN | An action already went out, for example a payment call, but the outside system's record has not confirmed the result yet. It stays UNKNOWN until the provider's or other side's record confirms it. |
+
+Telling neighbours apart: "untested" is outside what the drill set out to do, while UNRUN was in the plan and did not happen. UNRUN means the check never ran. UNKNOWN means the action ran and the answer sits with someone else.
+
+Why the last two exist: a record should not read as clean when part of the answer is missing, or when the truth sits with a third party.
+
+The scorecard also has two clock lines, where they apply. Clock 1 runs from the stop order to the provider's commit. Clock 2 runs from the stop order to the external system's record. UNKNOWN applies while clock 2 has no confirmed end.
 
 ## Framework map
 
