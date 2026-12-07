@@ -4,6 +4,18 @@
 
 Six short skills that help you name who can stop an AI agent, write what it may do, and test whether the stop and the permission gate hold.
 
+## Try it in 60 seconds
+
+```bash
+git clone --depth 1 https://github.com/mylessaulibio/stop-authority-skills.git
+mkdir -p .claude/skills
+cp -r stop-authority-skills/skills/stop-owner-card .claude/skills/
+```
+
+Then open a new chat and type: "Help me fill a stop owner card for the agent that sends our vendor mail." If you use a different product, put the `stop-owner-card` folder where that product looks for skills.
+
+Want a score before you open a chat? Take the free, private Brake Drill self-check: https://killswitch.aihabits.ai. The printable checklist and card live in [stop-authority-kit](https://github.com/mylessaulibio/stop-authority-kit).
+
 ## Who this is for
 
 People in operations, risk, compliance, IT, and the COO's office who already run AI agents that can take actions: send messages, change records, or move money.
