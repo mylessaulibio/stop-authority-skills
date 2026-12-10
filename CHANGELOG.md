@@ -2,6 +2,16 @@
 
 ## Unreleased
 
+### 2026-12-10: Related repos in the README
+
+**Intent**
+
+Add a short list of the three related code repos under "More on this theme".
+
+**Purpose**
+
+Someone who has used the skills can find the package, the sandbox Stop Test and the incident ledger without leaving the page.
+
 - README: added "What to type, and what you get back" under the six skills.
 - Added two issue forms, "Fix or unclear wording" and "Suggest a skill", and a "How to contribute" section in the README.
 - Added CONTRIBUTING.md.

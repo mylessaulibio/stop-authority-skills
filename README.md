@@ -122,6 +122,9 @@ Filled cards name people, systems and switch locations. Use an AI tool your comp
 
 - Free tools on the same theme: the [Stop Authority Kit](https://github.com/mylessaulibio/stop-authority-kit) and writing at [aihabits.ai](https://aihabits.ai).
 - Brake Drill, a short practice page: [killswitch.aihabits.ai](https://killswitch.aihabits.ai)
+- [stop-authority](https://github.com/mylessaulibio/stop-authority): a Python package to list what an agent did after a stop, plus a fail-closed guard and a blast radius scan
+- [stop-test-harness](https://github.com/mylessaulibio/stop-test-harness): a sandbox Stop Test on notional agents
+- [agent-incident-ledger](https://github.com/mylessaulibio/agent-incident-ledger): real AI agent incidents, each scored on three stop numbers, with sources
 
 This pack is free under the [MIT License](LICENSE). Copyright Myles Saulibio, 2026.
 
