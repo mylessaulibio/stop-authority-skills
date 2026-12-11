@@ -4,6 +4,13 @@
 
 Six short skills that help you name who can stop an AI agent, write what it may do, and test whether the stop and the permission gate hold.
 
+- [Try it in 60 seconds](#try-it-in-60-seconds)
+- [Who this is for](#who-this-is-for)
+- [How to install one skill](#how-to-install-one-skill)
+- [The six skills](#the-six-skills)
+- [Outcome labels](#outcome-labels)
+- [How to contribute](#how-to-contribute)
+
 ## Try it in 60 seconds
 
 ```bash

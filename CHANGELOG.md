@@ -2,6 +2,14 @@
 
 ## Unreleased
 
+- README: added "What to type, and what you get back" under the six skills.
+- Added two issue forms, "Fix or unclear wording" and "Suggest a skill", and a "How to contribute" section in the README.
+- Added CONTRIBUTING.md.
+- stop-drill: the After step now describes the two-step check, the fixed drill and then the re-drill with the inputs varied.
+- temptation-test: moved the long notional example to example.md in the same folder.
+
+## v0.1.0 (10 December 2026)
+
 ### 2026-12-06: UNRUN and UNKNOWN outcome labels, and two clocks
 
 **Intent**
@@ -20,13 +28,6 @@ Label naming borrowed from a public LinkedIn exchange with Marcin Marzec (Saphan
 - skills/stop-drill/SKILL.md: label guidance, two clock lines and an outcome labels table in the scorecard, filled into the notional example, and two new "will not do" lines.
 - skills/agent-stop-runbook/SKILL.md: a short note, and two evidence lines for UNKNOWN and UNRUN items.
 
-- README: added "What to type, and what you get back" under the six skills.
-- Added two issue forms, "Fix or unclear wording" and "Suggest a skill", and a "How to contribute" section in the README.
-- Added CONTRIBUTING.md.
-- stop-drill: the After step now describes the two-step check, the fixed drill and then the re-drill with the inputs varied.
-- temptation-test: moved the long notional example to example.md in the same folder.
-
-## 1.0.0 (1 December 2026)
 
 Initial release. Six stop authority skills:
 
