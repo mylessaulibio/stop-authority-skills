@@ -21,7 +21,9 @@ cp -r stop-authority-skills/skills/stop-owner-card .claude/skills/
 
 Then open a new chat and type: "Help me fill a stop owner card for the agent that sends our vendor mail." If you use a different product, put the `stop-owner-card` folder where that product looks for skills.
 
-Want a score before you open a chat? Take the free, private Brake Drill self-check: https://killswitch.aihabits.ai. The printable checklist and card live in [stop-authority-kit](https://github.com/mylessaulibio/stop-authority-kit).
+Want to see a filled result before you install anything? Open the [stop drill example](skills/stop-drill/example.md), a notional scorecard from a practice drill.
+
+Want a score before you open a chat? Take the free, private Brake Drill self-check: https://killswitch.aihabits.ai/?utm_source=github&utm_medium=readme&utm_campaign=stop-authority-skills. The printable checklist and card live in [stop-authority-kit](https://github.com/mylessaulibio/stop-authority-kit).
 
 ## Who this is for
 
@@ -40,6 +42,13 @@ You can install a single skill. You do not need the whole pack.
 1. Copy the folder for that skill (for example `skills/stop-owner-card`). The folder must contain the `SKILL.md` file.
 2. Drop that folder into your skills library. For Claude Code, put it at `.claude/skills/stop-owner-card/`. For other products, see your product's skills docs. If the product asks for a file, zip the folder and upload the zip.
 3. Open a new chat and ask it to use the skill, for example: "Help me fill a stop owner card for the agent that sends our vendor mail."
+
+No command line? Do it from the repo page instead:
+
+1. Click the green **Code** button, then click **Download ZIP**.
+2. Unzip the downloaded file.
+3. Open the `skills` folder inside it and copy the folder for the skill you want.
+4. Paste that folder into your skills library, as in step 2 above.
 
 ## The six skills
 
@@ -121,7 +130,7 @@ Filled cards name people, systems and switch locations. Use an AI tool your comp
 ## More on this theme
 
 - Free tools on the same theme: the [Stop Authority Kit](https://github.com/mylessaulibio/stop-authority-kit) and writing at [aihabits.ai](https://aihabits.ai).
-- Brake Drill, a short practice page: [killswitch.aihabits.ai](https://killswitch.aihabits.ai)
+- Brake Drill, a short practice page: [killswitch.aihabits.ai](https://killswitch.aihabits.ai/?utm_source=github&utm_medium=readme&utm_campaign=stop-authority-skills)
 - [stop-authority](https://github.com/mylessaulibio/stop-authority): a Python package to list what an agent did after a stop, plus a fail-closed guard and a blast radius scan
 - [stop-test-harness](https://github.com/mylessaulibio/stop-test-harness): a sandbox Stop Test on notional agents
 - [agent-incident-ledger](https://github.com/mylessaulibio/agent-incident-ledger): real AI agent incidents, each scored on three stop numbers, with sources
