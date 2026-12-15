@@ -21,7 +21,7 @@ cp -r stop-authority-skills/skills/stop-owner-card .claude/skills/
 
 Then open a new chat and type: "Help me fill a stop owner card for the agent that sends our vendor mail." If you use a different product, put the `stop-owner-card` folder where that product looks for skills.
 
-Want to see a filled result before you install anything? Open the [stop drill example](skills/stop-drill/example.md), a notional scorecard from a practice drill.
+Open the [stop drill example](skills/stop-drill/example.md) to see a filled-in scorecard. The people and company in it are notional.
 
 Want a score before you open a chat? Take the free, private Brake Drill self-check: https://killswitch.aihabits.ai/?utm_source=github&utm_medium=readme&utm_campaign=stop-authority-skills. The printable checklist and card live in [stop-authority-kit](https://github.com/mylessaulibio/stop-authority-kit).
 
@@ -48,7 +48,7 @@ No command line? Do it from the repo page instead:
 1. Click the green **Code** button, then click **Download ZIP**.
 2. Unzip the downloaded file.
 3. Open the `skills` folder inside it and copy the folder for the skill you want.
-4. Paste that folder into your skills library, as in step 2 above.
+4. Paste that folder into your skills library, as in step 2 of the install steps above. If your product asks for a file, zip the folder first.
 
 ## The six skills
 
