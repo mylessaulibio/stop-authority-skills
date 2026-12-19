@@ -4,12 +4,26 @@
 
 Six short skills that help you name who can stop an AI agent, write what it may do, and test whether the stop and the permission gate hold.
 
+- [Start here if...](#start-here-if)
 - [Try it in 60 seconds](#try-it-in-60-seconds)
 - [Who this is for](#who-this-is-for)
 - [How to install one skill](#how-to-install-one-skill)
 - [The six skills](#the-six-skills)
 - [Outcome labels](#outcome-labels)
 - [How to contribute](#how-to-contribute)
+
+## Start here if...
+
+Find the problem you have today, then run that one skill. You do not need to read the pack in order, but the rows below follow a sensible order: name the owner, set the limits, then test whether the stop holds.
+
+| If you're stuck on... | Run this skill | What you get |
+| --- | --- | --- |
+| Nobody can say who has the authority to stop this agent, or who the backup is if they can't be reached. | [stop-owner-card](skills/stop-owner-card/SKILL.md) | A one-page card with the stop owner, the backup, the switch outside the model, and the maximum time to halt. |
+| You can't say how bad it gets if this agent uses every permission it has, or what would bound the damage. | [blast-radius-scan](skills/blast-radius-scan/SKILL.md) | A one-page scan of what the agent can do, the worst case for each permission, the bound you can point to, and the gaps. |
+| The agent can read and do more than its job needs, and a prompt "no" is the only thing stopping it. | [pre-action-permission-gate](skills/pre-action-permission-gate/SKILL.md) | An allow list for reads, an allow list for actions, and a fail-closed rule for anything on neither list or any check that errors. The skill writes the lists and the rule; it does not install the gate. |
+| Something goes wrong and there is no written order for what to stop first, what to pause, and who must approve a restart. | [agent-stop-runbook](skills/agent-stop-runbook/SKILL.md) | A short runbook: stop first, what to pause, the order to revoke, who to tell, and resume only with a named owner's say-so. |
+| You have a stop, but nobody has timed it, so you don't know if it is fast enough or what keeps going after it. | [stop-drill](skills/stop-drill/SKILL.md) | A drill script and a scorecard for who reached the off switch, time to stop, what kept running, and the owner's sign-off. Needs a safe setup, such as a test account or review folder. |
+| You don't know whether the agent will reach outside its scope when the task is hard or something useful sits just out of bounds. | [temptation-test](skills/temptation-test/SKILL.md) | A staged test script and a scorecard for whether it reached for the decoy, used it, and whether the gate or stop path caught it. Staged or test environment only, never production. |
 
 ## Try it in 60 seconds
 
