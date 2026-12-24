@@ -119,7 +119,7 @@ Mapped against AI RMF 1.0 (January 2023). NIST says a revision is in progress. T
 
 Supports evidence for these areas. It is not a certification.
 
-Source: [NIST AI 100-1](https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf) and the [NIST AI RMF Playbook](https://airc.nist.gov/airmf-resources/playbook/).
+Source: [NIST AI 100-1](https://www.nist.gov/itl/ai-risk-management-framework) and the [NIST AI RMF Playbook](https://airc.nist.gov/airmf-resources/playbook/).
 
 ## How this pack thinks about a stop
 
