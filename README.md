@@ -37,7 +37,7 @@ Then open a new chat and type: "Help me fill a stop owner card for the agent tha
 
 Open the [stop drill example](skills/stop-drill/example.md) to see a filled-in scorecard. The people and company in it are notional.
 
-Want a score before you open a chat? Take the free, private Brake Drill self-check: https://killswitch.aihabits.ai/?utm_source=github&utm_medium=readme&utm_campaign=stop-authority-skills. The printable checklist and card live in [stop-authority-kit](https://github.com/mylessaulibio/stop-authority-kit).
+Want a score before you open a chat? Take the free, private [Brake Drill self-check](https://killswitch.aihabits.ai/?utm_source=github&utm_medium=readme&utm_campaign=stop-authority-skills). The printable checklist and card live in [stop-authority-kit](https://github.com/mylessaulibio/stop-authority-kit).
 
 ## Who this is for
 
@@ -151,7 +151,7 @@ Filled cards name people, systems and switch locations. Use an AI tool your comp
 
 This pack is free under the [MIT License](LICENSE). Copyright Myles Saulibio, 2026.
 
-Last reviewed: 1 December 2026
+Last reviewed: 26 December 2026
 
 Not legal or compliance advice.
 
