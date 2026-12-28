@@ -1,6 +1,7 @@
 ---
 name: agent-stop-runbook
 description: Write a live incident runbook for one AI agent: stop first, then find out what it did, then resume only when a named human owner says so. Use when you need a one-page plan before something goes wrong, when an agent is already misbehaving, when you want the steps the team will follow under pressure, or for incident response for an AI agent.
+disable-model-invocation: true
 ---
 
 # Agent stop runbook
@@ -114,6 +115,7 @@ Date and time the stop was released, and by whom:
 - It will not invent menu paths, vendor settings, or times. If a path is unknown, write "check in the app's settings" rather than guess.
 - It will not treat "we got an alert" as the same thing as the power to stop the next action.
 - It will not declare the incident over. Only the named stop owner can sign a restart.
+- Only a human operator may invoke this skill, including its resume and restart steps.
 
 Supports evidence for NIST AI RMF GOVERN 4.3, MAP 3.5, MANAGE 2.3, MANAGE 2.4, MANAGE 4.3. It is not a certification.
 
