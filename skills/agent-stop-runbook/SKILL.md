@@ -1,6 +1,6 @@
 ---
 name: agent-stop-runbook
-description: Write a live incident runbook for one AI agent: stop first, then find out what it did, then resume only when a named human owner says so. Use when you need a one-page plan before something goes wrong, when an agent is already misbehaving, when you want the steps the team will follow under pressure, or for incident response for an AI agent.
+description: "Write a live incident runbook for one AI agent: stop first, then find out what it did, then resume only when a named human owner says so. Use when you need a one-page plan before something goes wrong, when an agent is already misbehaving, when you want the steps the team will follow under pressure, or for incident response for an AI agent."
 disable-model-invocation: true
 ---
 
