@@ -148,6 +148,9 @@ Filled cards name people, systems and switch locations. Use an AI tool your comp
 - [stop-authority](https://github.com/mylessaulibio/stop-authority): a Python package to list what an agent did after a stop, plus a fail-closed guard and a blast radius scan
 - [stop-test-harness](https://github.com/mylessaulibio/stop-test-harness): a sandbox Stop Test on notional agents
 - [agent-incident-ledger](https://github.com/mylessaulibio/agent-incident-ledger): real AI agent incidents, each scored on three stop numbers, with sources
+- [See how to stop an agent and revoke its access in each connected app](https://aihabits.ai/repos/stop-authority-skills.html?utm_source=github&utm_medium=readme&utm_campaign=stop-authority-skills)
+- [Check an AI agent's blast radius before it runs unattended](https://aihabits.ai/skills/blast-radius-scan.html?utm_source=github&utm_medium=readme&utm_campaign=stop-authority-skills)
+- [Run a timed drill to test whether an AI agent stops](https://aihabits.ai/skills/stop-drill.html?utm_source=github&utm_medium=readme&utm_campaign=stop-authority-skills)
 
 This pack is free under the [MIT License](LICENSE). Copyright Myles Saulibio, 2026.
 
