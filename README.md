@@ -77,7 +77,7 @@ No command line? Do it from the repo page instead:
 
 ### Starting the runbook skill
 
-The [agent-stop-runbook](skills/agent-stop-runbook/SKILL.md) skill is meant to be started by a human operator. Its header sets `disable-model-invocation: true`. This covers stopping, resuming and restarting.
+The [agent-stop-runbook](skills/agent-stop-runbook/SKILL.md) skill is meant to be started by a human operator. Its header sets `disable-model-invocation: true`, so the agent can't start it on its own. That holds for stopping, resuming and restarting.
 
 ### What to type, and what you get back
 
