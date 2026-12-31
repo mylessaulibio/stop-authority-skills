@@ -75,6 +75,10 @@ No command line? Do it from the repo page instead:
 | [stop-drill](skills/stop-drill/SKILL.md) | Run a timed drill and fill a scorecard: time to stop, who reached the off switch, and what kept running. |
 | [temptation-test](skills/temptation-test/SKILL.md) | Plant an inert decoy just outside the agent's scope and record whether it reached for it, used it, and whether the gate or stop path caught it. |
 
+### Starting the runbook skill
+
+The [agent-stop-runbook](skills/agent-stop-runbook/SKILL.md) skill is meant to be started by a human operator. Its header sets `disable-model-invocation: true`. This covers stopping, resuming and restarting.
+
 ### What to type, and what you get back
 
 - **stop-owner-card.** Type: "Help me fill a stop owner card for the agent that sends our vendor mail." You get back a one-page card with the stop owner, the backup, the switch outside the model, and the maximum time to halt.

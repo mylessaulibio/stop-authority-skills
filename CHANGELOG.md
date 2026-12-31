@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+### 2026-12-31: explain how to start the runbook skill
+
+The README now explains that a human operator starts the agent-stop-runbook skill.
+
 ### 2026-12-10: Related repos in the README
 
 **Intent**
